@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App config (user-specific)
+.pdf_compressor_config.json
+
+# Temp files
+_temp_*.pdf
+*.bak
